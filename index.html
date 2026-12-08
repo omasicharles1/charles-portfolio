@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Charles Portfolio | Charles Omasi</title>
+  <meta name="description" content="Portfolio of Charles Omasi — Graphic Designer, UI/UX Designer and Front-End Developer based in Owerri, Nigeria." />
+
+  <!-- Editorial & Modern Geometric Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Preserved Interactive Canvas Background -->
+  <canvas id="background-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal Top Signature Bar -->
+  <header class="top-bar">
+    <a href="#home" class="brand-mark" aria-label="Charles Portfolio Home">
+      <svg class="brand-svg" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.5" />
+        <path d="M22.5 12.8C21.2 11.4 19.4 10.6 17.3 10.6C13.2 10.6 10.2 13.7 10.2 18C10.2 22.3 13.2 25.4 17.3 25.4C19.5 25.4 21.3 24.5 22.6 23" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        <circle cx="23.5" cy="18" r="2.2" fill="#b9975b" />
+      </svg>
+      <span class="brand-text">CHARLES</span>
+    </a>
+
+    <div class="availability-pill glass-surface">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span>Available for Projects</span>
+    </div>
+  </header>
+
+  <!-- Floating Liquid-Glass Navigation Dock -->
+  <nav class="floating-dock glass-surface" aria-label="Primary section navigation">
+    <ul class="dock-list">
+      <li class="dock-item">
+        <button type="button" class="dock-btn is-active" data-target="home" aria-label="Go to Home section" aria-current="true">
+          <span class="dock-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5" />
+              <path d="M5.5 9.5V20h13V9.5" />
+            </svg>
+          </span>
+          <span class="dock-label">Home</span>
+        </button>
+      </li>
+
+      <li class="dock-item">
+        <button type="button" class="dock-btn" data-target="about" aria-label="Go to About section">
+          <span class="dock-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4.5 20.5c1.5-4 4.5-6 7.5-6s6 2 7.5 6" />
+            </svg>
+          </span>
+          <span class="dock-label">About</span>
+        </button>
+      </li>
+
+      <li class="dock-item">
+        <button type="button" class="dock-btn" data-target="projects" aria-label="Go to Projects section">
+          <span class="dock-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" />
+              <rect x="13.5" y="3.5" width="7" height="7" rx="1.5" />
+              <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
+              <rect x="13.5" y="13.5" width="7" height="7" rx="1.5" />
+            </svg>
+          </span>
+          <span class="dock-label">Work</span>
+        </button>
+      </li>
+
+      <li class="dock-item">
+        <button type="button" class="dock-btn" data-target="contact" aria-label="Go to Contact section">
+          <span class="dock-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2.5" />
+              <path d="M4 7l8 6 8-6" />
+            </svg>
+          </span>
+          <span class="dock-label">Contact</span>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- ================= SECTION 01: HOME ================= -->
+    <section id="home" class="section hero-section" data-section="home">
+      <div class="container hero-layout">
+        <div class="hero-eyebrow reveal-item">
+          <span class="section-index">01</span>
+          <span class="divider-line" aria-hidden="true"></span>
+          <span class="identity-text">Charles Omasi</span>
+        </div>
+
+        <h1 class="hero-name reveal-item">
+          <span class="name-line">CHARLES</span>
+          <span class="role-line">
+            <span class="role-serif">Front-End Developer</span>
+            <span class="role-amp">&amp;</span>
+            <span class="role-sans">Graphic Designer</span>
+          </span>
+        </h1>
+
+        <div class="hero-bottom-grid">
+          <p class="hero-headline reveal-item">
+            I create thoughtful digital experiences through graphic design, UI/UX and front-end development.
+          </p>
+
+          <div class="hero-intro-block reveal-item">
+            <p class="hero-intro">
+              I enjoy turning ideas into clear, engaging designs and responsive websites. I value good communication, flexibility and collaboration, and I believe in finding fair solutions that leave everyone involved satisfied.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Selected Work</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-glass glass-surface">
+                <span>Start a Conversation</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Subtle Scroll Hint -->
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+          <span class="scroll-line" aria-hidden="true"></span>
+          <span>Scroll to explore</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 02: ABOUT ME ================= -->
+    <section id="about" class="section about-section" data-section="about">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <span class="section-index">02</span>
+          <h2 class="section-title">About &amp; <em>Craft</em></h2>
+        </div>
+
+        <div class="about-composition">
+          <!-- Left Editorial Narrative -->
+          <div class="about-narrative reveal-item">
+            <p class="about-lead">
+              Hello, I'm <strong>Charles Omasi</strong>—a graphic designer, UI/UX designer and front-end developer interested in creating digital experiences that look good and feel intuitive.
+            </p>
+            <p class="about-body">
+              I enjoy building responsive interfaces with HTML, CSS and JavaScript, while paying attention to usability, visual hierarchy and the small details that make a website enjoyable to use.
+            </p>
+            <p class="about-body">
+              I also enjoy graphic and UI/UX design. I value clear communication, flexibility and collaboration, and I believe good work comes from finding solutions that leave everyone involved satisfied. I am currently learning C++ as I explore game development.
+            </p>
+
+            <!-- Editable Personal Details Placeholders -->
+            <dl class="about-meta">
+              <div class="meta-row">
+                <dt>Based In</dt>
+                <dd>Owerri, Imo State, Nigeria</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Focus</dt>
+                <dd>Graphic Design, UI/UX &amp; Front-End Development</dd>
+              </div>
+              <div class="meta-row">
+                <dt>Availability</dt>
+                <dd>Open to freelance work &amp; collaborations</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Right Interactive Skills Matrix -->
+          <div class="skills-panel reveal-item">
+            <div class="skills-tabs" role="tablist" aria-label="Skill categories">
+              <button type="button" class="skill-tab is-active" data-skill-group="technical" role="tab" aria-selected="true">Technical</button>
+              <button type="button" class="skill-tab" data-skill-group="creative" role="tab" aria-selected="false">Creative</button>
+              <button type="button" class="skill-tab" data-skill-group="workflow" role="tab" aria-selected="false">Approach</button>
+            </div>
+
+            <div class="skill-pills-grid" id="skillPillsContainer">
+              <!-- Populated and updated interactively by script.js -->
+            </div>
+
+            <div class="skill-inspector glass-surface" aria-live="polite">
+              <div class="inspector-top">
+                <span class="inspector-badge" id="inspectorBadge">Technical Skill</span>
+                <span class="inspector-tag" id="inspectorTag">Core Stack</span>
+              </div>
+              <h3 class="inspector-title" id="inspectorTitle">HTML5 &amp; Semantic Markup</h3>
+              <p class="inspector-desc" id="inspectorDesc">
+                Building accessible, SEO-friendly document structures that serve as a rock-solid foundation for modern responsive interfaces.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 03: PROJECTS / SELECTED WORK ================= -->
+    <section id="projects" class="section projects-section" data-section="projects">
+      <div class="container">
+        <div class="projects-header-row reveal-item">
+          <div>
+            <span class="section-index">03</span>
+            <h2 class="section-title">Selected <em>Work</em></h2>
+          </div>
+
+          <!-- Category Filter Controls -->
+          <div class="project-filters glass-surface" role="tablist" aria-label="Filter projects by discipline">
+            <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+            <button type="button" class="filter-pill" data-filter="web">Web &amp; Dev</button>
+            <button type="button" class="filter-pill" data-filter="ui">UI/UX</button>
+            <button type="button" class="filter-pill" data-filter="graphic">Graphic Design</button>
+            <button type="button" class="filter-pill" data-filter="experiment">Experiments</button>
+          </div>
+        </div>
+
+        <p class="project-placeholder-note">These are sample concepts and placeholder entries. I’ll replace them with my own completed projects over time.</p>
+
+        <!-- Editorial Asymmetric Gallery Grid -->
+        <div class="projects-gallery" id="projectsGallery">
+          <!-- Project 1 (Featured Wide) -->
+          <article class="project-item project-featured reveal-item" data-category="web">
+            <div class="project-media">
+              <img
+                src="https://images.unsplash.com/photo-1530435460869-d13625c69bbf?auto=format&fit=crop&w=1200&q=80"
+                alt="Editorial website layout displayed on a clean desktop monitor"
+                loading="lazy"
+              />
+              <span class="project-cat-badge glass-surface">Website Design</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top-meta">
+                <span class="project-number">01</span>
+                <a href="#contact" class="project-link glass-surface" aria-label="Discuss a similar project to sample 01">
+                  <span>Discuss a Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="project-title">Atelier Editorial Web Concept</h3>
+              <p class="project-desc">
+                Sample concept: A typography-led digital showcase built with modular CSS Grid, responsive fluid scaling, and smooth page pacing.</p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-item reveal-item" data-category="web">
+            <div class="project-media">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80"
+                alt="Laptop displaying clean front-end code on a minimalist desk"
+                loading="lazy"
+              />
+              <span class="project-cat-badge glass-surface">Front-End Dev</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top-meta">
+                <span class="project-number">02</span>
+                <a href="#contact" class="project-link glass-surface" aria-label="Discuss a similar project to sample 02">
+                  <span>Discuss a Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="project-title">Interactive Studio Landing System</h3>
+              <p class="project-desc">
+                Sample concept: Custom vanilla JavaScript interface featuring dynamic filtering, Intersection Observer reveals, and zero-dependency performance.</p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-item reveal-item" data-category="ui">
+            <div class="project-media">
+              <img
+                src="https://images.unsplash.com/photo-1767449441925-737379bc2c4d?auto=format&fit=crop&w=1000&q=80"
+                alt="Mobile application UI and UX design screens"
+                loading="lazy"
+              />
+              <span class="project-cat-badge glass-surface">UI/UX Design</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top-meta">
+                <span class="project-number">03</span>
+                <a href="#contact" class="project-link glass-surface" aria-label="Discuss a similar project to sample 03">
+                  <span>Discuss a Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="project-title">Civic Pulse Mobile App Interface</h3>
+              <p class="project-desc">
+                Sample concept: User-centered mobile flow mapping and high-contrast interface system designed for clarity on the move.</p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-item reveal-item" data-category="graphic">
+            <div class="project-media">
+              <img
+                src="https://images.unsplash.com/photo-1741896135701-f4fbb6c3953d?auto=format&fit=crop&w=1000&q=80"
+                alt="Minimalist product packaging and brand identity mockup"
+                loading="lazy"
+              />
+              <span class="project-cat-badge glass-surface">Graphic Design</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top-meta">
+                <span class="project-number">04</span>
+                <a href="#contact" class="project-link glass-surface" aria-label="Discuss a similar project to sample 04">
+                  <span>Discuss a Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="project-title">Botanical Care Packaging Identity</h3>
+              <p class="project-desc">
+                Sample concept: Minimalist tactile packaging system, restrained neutral palette, and bespoke typographic label hierarchy.</p>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-item reveal-item" data-category="graphic">
+            <div class="project-media">
+              <img
+                src="https://images.unsplash.com/photo-1784471397992-0a87e0d4efdd?auto=format&fit=crop&w=1000&q=80"
+                alt="Layered contemporary event poster graphic design"
+                loading="lazy"
+              />
+              <span class="project-cat-badge glass-surface">Poster &amp; Print</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top-meta">
+                <span class="project-number">05</span>
+                <a href="#contact" class="project-link glass-surface" aria-label="Discuss a similar project to sample 05">
+                  <span>Discuss a Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="project-title">Soundwave Visual Poster Series</h3>
+              <p class="project-desc">
+                Sample concept: Expressive print and street-poster series exploring bold display typography, rhythm, and layered visual tension.</p>
+            </div>
+          </article>
+
+          <!-- Project 6 (Featured Wide) -->
+          <article class="project-item project-featured reveal-item" data-category="experiment">
+            <div class="project-media">
+              <img
+                src="https://images.unsplash.com/photo-1621944190310-e3cca1564bd7?auto=format&fit=crop&w=1200&q=80"
+                alt="Minimalist monochrome book cover and spatial grid experiment"
+                loading="lazy"
+              />
+              <span class="project-cat-badge glass-surface">Creative Experiment</span>
+            </div>
+            <div class="project-content">
+              <div class="project-top-meta">
+                <span class="project-number">06</span>
+                <a href="#contact" class="project-link glass-surface" aria-label="Discuss a similar project to sample 06">
+                  <span>Discuss a Project</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8" />
+                  </svg>
+                </a>
+              </div>
+              <h3 class="project-title">Kinetic Canvas &amp; Grid Study</h3>
+              <p class="project-desc">
+                Sample concept: An interactive physics-driven background study combining HTML5 Canvas collisions with translucent liquid-glass interfaces.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 04: CONTACT ================= -->
+    <section id="contact" class="section contact-section" data-section="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- Left Info & Socials -->
+          <div class="contact-info reveal-item">
+            <span class="section-index">04</span>
+            <h2 class="section-title">Let's Build <em>Together</em></h2>
+            <p class="contact-lead">
+              Have a website concept, a brand identity in mind, or a creative collaboration you'd like to explore? I'd love to hear about it.
+            </p>
+
+            <!-- Direct Email & Copy Action -->
+            <div class="email-block">
+              <span class="email-label">Direct Email</span>
+              <div class="email-actions">
+                <a href="mailto:omasicharles1@gmail.com" class="email-address" data-contact-email>omasicharles1@gmail.com</a>
+                <button type="button" class="btn-copy glass-surface" id="copyEmailBtn" data-email="omasicharles1@gmail.com">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+                  </svg>
+                  <span id="copyBtnText">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Social Links (Inline SVG Icons) -->
+            <div class="social-group">
+              <span class="email-label">Elsewhere</span>
+              <div class="social-links">
+                <a href="https://github.com/" class="social-pill glass-surface" data-social="github" target="_blank" rel="noopener noreferrer" aria-label="GitHub (update link in script.js)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+
+                <a href="https://wa.me/2349162989558" class="social-pill glass-surface" data-social="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 3.5a2 2 0 00-2 2v13a2 2 0 002 2h10a2 2 0 002-2v-13a2 2 0 00-2-2H7z" />
+                    <path d="M10 17.5h4" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+
+                <a href="https://www.linkedin.com/" class="social-pill glass-surface" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (update link in script.js)">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="4" />
+                    <path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 00-4 0" />
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-extra glass-surface" aria-label="Contact details">
+              <p><span>Phone</span> <a href="tel:+2349162989568">09162989568</a></p>
+              <p><span>WhatsApp</span> <a href="https://wa.me/2349162989558" target="_blank" rel="noopener noreferrer">09162989558</a></p>
+              <p><span>Location</span> <span>FUTO Road, Owerri, Imo State, Nigeria</span></p>
+            </div>
+          </div>
+
+          <!-- Right Contact Form -->
+          <form class="contact-form reveal-item" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Charles Omasi" autocomplete="name" required />
+              <span class="field-error" id="nameError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="you@domain.com" autocomplete="email" required />
+              <span class="field-error" id="emailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">Project Details</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell me about your website, design needs, or timeline..." required></textarea>
+              <span class="field-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              <span>Validate &amp; Compose Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+              </svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Charles Omasi. Crafted with native HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@
 const PORTFOLIO_SETTINGS = {
   email: "omasicharles1@gmail.com",
   phone: "+2349162989568",
-  whatsapp: "https://wa.me/2349162989558",
+  whatsapp: "https://wa.me/2349162989568",
   location: "FUTO Road, Owerri, Imo State, Nigeria",
   social: {
     github: "https://github.com/",       // Replace with your profile URL when created
